@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FoodPass – Tu menú listo, sin colas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav-logo">
+      <div class="logo-mark">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+          <path d="M3 5h12M3 9h8M3 13h5" stroke="white" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <span>FoodPass</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#como-funciona">Cómo funciona</a></li>
+      <li><a href="#ecosistema">App</a></li>
+      <li><a href="#pagos">Beneficios</a></li>
+    </ul>
+    <a href="#descarga" class="btn-nav">Get App</a>
+    <button class="nav-burger" id="burger">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="hero-blob blob1"></div>
+      <div class="hero-blob blob2"></div>
+      <div class="hero-grid"></div>
+    </div>
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Disponible en Android
+        </div>
+        <h1 class="hero-title">
+          Tu menú listo,<br/>
+          <em>sin colas</em>
+        </h1>
+        <p class="hero-desc">
+          Reserva tu plato favorito con anticipación mediante tickets digitales QR. Olvídate de las esperas y disfruta tu almuerzo al instante.
+        </p>
+        <div class="hero-ctas">
+          <a href="#descarga" class="cta-primary">
+            <svg width="16" height="16" fill="none" viewBox="0 0 16 16"><path d="M8 2v8M5 7l3 3 3-3M2 12h12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Descargar App
+          </a>
+          <a href="#como-funciona" class="cta-secondary">
+            Ver cómo funciona
+            <svg width="14" height="14" fill="none" viewBox="0 0 14 14"><path d="M3 7h8M8 4l3 3-3 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">1k+</span>
+            <span class="stat-label">Usuarios activos</span>
+          </div>
+          <div class="stat-div"></div>
+          <div class="stat">
+            <span class="stat-num">100+</span>
+            <span class="stat-label">Instituciones</span>
+          </div>
+          <div class="stat-div"></div>
+          <div class="stat">
+            <span class="stat-num">0 min</span>
+            <span class="stat-label">Tiempo de espera</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="phone-wrap">
+          <div class="phone-shadow"></div>
+          <div class="phone">
+            <div class="phone-notch"></div>
+            <div class="phone-inner">
+
+              <div class="app-header">
+                <div>
+                  <div class="app-greeting">Buenos días </div>
+                  <div class="app-user">Gabriel</div>
+                </div>
+                <div class="app-avatar">G</div>
+              </div>
+
+              <div class="app-search">
+                <svg width="14" height="14" fill="none" viewBox="0 0 14 14"><circle cx="6" cy="6" r="4" stroke="#9ca3af" stroke-width="1.5"/><path d="M10 10l2 2" stroke="#9ca3af" stroke-width="1.5" stroke-linecap="round"/></svg>
+                <span>Buscar platos...</span>
+              </div>
+
+              <div class="app-section-label">Menú de hoy</div>
+
+              <div class="app-card featured">
+                <div class="card-img"></div>
+                <div class="card-body">
+                  <div class="card-tag">Popular</div>
+                  <div class="card-name">Lomo Saltado</div>
+                  <div class="card-row">
+                    <span class="card-price">S/ 14.00</span>
+                    <button class="card-add">+</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="app-cards-row">
+                <div class="app-card-sm">
+                  <div class="card-sm-img img2"></div>
+                  <div class="card-sm-name">Ají de Gallina</div>
+                  <div class="card-sm-price">S/ 12.00</div>
+                </div>
+                <div class="app-card-sm">
+                  <div class="card-sm-img img3"></div>
+                  <div class="card-sm-name">Ceviche</div>
+                  <div class="card-sm-price">S/ 16.00</div>
+                </div>
+              </div>
+
+              <div class="app-ticket">
+                <div class="ticket-left">
+                  <div class="ticket-status">
+                    <div class="status-dot"></div>
+                    Ticket activo
+                  </div>
+                  <div class="ticket-name">Lomo Saltado</div>
+                  <div class="ticket-time">Listo en ~5 min</div>
+                </div>
+                <div class="ticket-qr">
+                  <div class="qr-inner">
+                    <div class="qr-corner tl"></div>
+                    <div class="qr-corner tr"></div>
+                    <div class="qr-center"></div>
+                    <div class="qr-corner bl"></div>
+                    <div class="qr-corner br"></div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <div class="float-card fc1">
+            <svg width="16" height="16" fill="none" viewBox="0 0 16 16"><circle cx="8" cy="8" r="7" fill="#1DB954"/><path d="M5 8l2 2 4-4" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Pedido confirmado</span>
+          </div>
+          <div class="float-card fc2">
+            <div class="fc-icon">⏱</div>
+            <div>
+              <div class="fc-label">Tiempo ahorrado</div>
+              <div class="fc-val">~20 min</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ECOSISTEMA -->
+  <section class="ecosystem" id="ecosistema">
+    <div class="container">
+      <div class="section-eyebrow">Ecosistema</div>
+      <h2 class="section-title">Una plataforma,<br/>dos experiencias</h2>
+      <p class="section-desc">Tecnología diseñada para usuarios y negocios por igual.</p>
+
+      <div class="eco-grid">
+        <div class="eco-card eco-user">
+          <div class="eco-tag">Para Usuarios</div>
+          <h3>App Móvil <span class="tech-label">Flutter</span></h3>
+          <p>Explora menús, reserva tu plato y gestiona tickets digitales. Una experiencia fluida en Android.</p>
+          <ul class="eco-features">
+            <li><span class="ef-dot"></span>Reserva en 3 pasos</li>
+            <li><span class="ef-dot"></span>Ticket QR instantáneo</li>
+            <li><span class="ef-dot"></span>Historial de pedidos</li>
+          </ul>
+          <div class="eco-visual-user">
+            <div class="ev-phone">
+              <div class="ev-screen">
+                <div class="ev-bar ev-bar1"></div>
+                <div class="ev-img-rect"></div>
+                <div class="ev-bar ev-bar2"></div>
+                <div class="ev-btn-row">
+                  <div class="ev-chip"></div>
+                  <div class="ev-chip ev-chip-green"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="eco-card eco-biz">
+          <div class="eco-tag eco-tag-dark">Para Negocios</div>
+          <h3>Panel Web <span class="tech-label tech-label-dark">Node.js</span></h3>
+          <p>Controla inventarios, valida tickets QR y analiza tus ventas desde una plataforma robusta y escalable.</p>
+          <ul class="eco-features eco-features-dark">
+            <li><span class="ef-dot ef-dot-green"></span>Dashboard en tiempo real</li>
+            <li><span class="ef-dot ef-dot-green"></span>Validación de tickets</li>
+            <li><span class="ef-dot ef-dot-green"></span>Reportes de ventas</li>
+          </ul>
+          <div class="eco-visual-biz">
+            <div class="ev-dash">
+              <div class="ev-dash-top">
+                <div class="ev-dash-dot"></div>
+                <div class="ev-dash-dot"></div>
+                <div class="ev-dash-dot"></div>
+              </div>
+              <div class="ev-dash-body">
+                <div class="ev-dash-side">
+                  <div class="evs-item active"></div>
+                  <div class="evs-item"></div>
+                  <div class="evs-item"></div>
+                  <div class="evs-item"></div>
+                </div>
+                <div class="ev-dash-main">
+                  <div class="ev-kpis">
+                    <div class="ev-kpi">
+                      <div class="ev-kpi-val">142</div>
+                      <div class="ev-kpi-label">Pedidos</div>
+                    </div>
+                    <div class="ev-kpi">
+                      <div class="ev-kpi-val green">S/1.8k</div>
+                      <div class="ev-kpi-label">Ingresos</div>
+                    </div>
+                  </div>
+                  <div class="ev-chart">
+                    <div class="ev-bar-wrap">
+                      <div class="ev-bar" style="height:35%"></div>
+                    </div>
+                    <div class="ev-bar-wrap">
+                      <div class="ev-bar" style="height:58%"></div>
+                    </div>
+                    <div class="ev-bar-wrap">
+                      <div class="ev-bar" style="height:42%"></div>
+                    </div>
+                    <div class="ev-bar-wrap">
+                      <div class="ev-bar" style="height:75%"></div>
+                    </div>
+                    <div class="ev-bar-wrap">
+                      <div class="ev-bar" style="height:60%"></div>
+                    </div>
+                    <div class="ev-bar-wrap">
+                      <div class="ev-bar ev-bar-active" style="height:90%"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CÓMO FUNCIONA -->
+  <section class="how" id="como-funciona">
+    <div class="container">
+      <div class="section-eyebrow">Proceso</div>
+      <h2 class="section-title">¿Cómo funciona?</h2>
+      <p class="section-desc">De la app a tu mesa en cuatro pasos simples.</p>
+
+      <div class="steps">
+        <div class="step" data-step="1">
+          <div class="step-icon-wrap">
+            <svg width="24" height="24" fill="none" viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <div class="step-content">
+            <h4>Separa tu menú</h4>
+            <p>Elige tu plato favorito del día directamente desde la app.</p>
+          </div>
+          <div class="step-connector"></div>
+        </div>
+        <div class="step" data-step="2">
+          <div class="step-icon-wrap">
+            <svg width="24" height="24" fill="none" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2" stroke="currentColor" stroke-width="2"/><path d="M3 10h18" stroke="currentColor" stroke-width="2"/><circle cx="8" cy="15" r="1.5" fill="currentColor"/><path d="M12 15h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <div class="step-content">
+            <h4>Obtén tu ticket</h4>
+            <p>Recibe un código QR único que garantiza tu pedido.</p>
+          </div>
+          <div class="step-connector"></div>
+        </div>
+        <div class="step" data-step="3">
+          <div class="step-icon-wrap">
+            <svg width="24" height="24" fill="none" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <div class="step-content">
+            <h4>Verifica en el local</h4>
+            <p>Muestra tu ticket en la entrada y pasa directo sin filas.</p>
+          </div>
+          <div class="step-connector"></div>
+        </div>
+        <div class="step" data-step="4">
+          <div class="step-icon-wrap">
+            <svg width="24" height="24" fill="none" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z" stroke="currentColor" stroke-width="2"/><path d="M8 12l2.5 2.5L16 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="step-content">
+            <h4>¡Buen provecho!</h4>
+            <p>Disfruta tu comida caliente y sin esperas.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGOS -->
+  <section class="payments" id="pagos">
+    <div class="container">
+      <div class="payments-inner">
+        <div class="payments-text">
+          <div class="section-eyebrow">Métodos de pago</div>
+          <h2>Paga como<br/>quieras</h2>
+          <p>Elige tu método favorito directamente en el flujo del pedido. Sin complicaciones.</p>
+          <div class="pay-methods">
+            <div class="pay-method">
+              <div class="pm-icon pm-yape">
+                <svg width="22" height="22" fill="none" viewBox="0 0 22 22"><rect width="22" height="22" rx="6" fill="#6C1FC1"/><path d="M6 11l3.5 3.5L16 8" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <div class="pm-name">Yape</div>
+                <div class="pm-desc">Transferencia inmediata con QR</div>
+              </div>
+            </div>
+            <div class="pay-method">
+              <div class="pm-icon pm-cash">
+                <svg width="22" height="22" fill="none" viewBox="0 0 22 22"><rect width="22" height="22" rx="6" fill="#059669"/><rect x="4" y="8" width="14" height="7" rx="1.5" stroke="white" stroke-width="1.6"/><circle cx="11" cy="11.5" r="2" stroke="white" stroke-width="1.4"/></svg>
+              </div>
+              <div>
+                <div class="pm-name">Efectivo</div>
+                <div class="pm-desc">Paga al llegar con ticket reservado</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="payments-visual">
+          <div class="pv-card">
+            <div class="pv-top">
+              <span class="pv-label">Resumen del pedido</span>
+              <span class="pv-status">Pendiente</span>
+            </div>
+            <div class="pv-item">
+              <div class="pv-item-img"></div>
+              <div class="pv-item-info">
+                <div class="pv-item-name">Lomo Saltado</div>
+                <div class="pv-item-qty">x1</div>
+              </div>
+              <div class="pv-item-price">S/ 14.00</div>
+            </div>
+            <div class="pv-divider"></div>
+            <div class="pv-total">
+              <span>Total</span>
+              <span class="pv-total-val">S/ 14.00</span>
+            </div>
+            <div class="pv-pay-opts">
+              <div class="pv-opt selected">
+                <svg width="16" height="16" fill="none" viewBox="0 0 22 22"><rect width="22" height="22" rx="6" fill="#6C1FC1"/><path d="M6 11l3.5 3.5L16 8" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Yape
+              </div>
+              <div class="pv-opt">
+                <svg width="16" height="16" fill="none" viewBox="0 0 22 22"><rect width="22" height="22" rx="6" fill="#e5e7eb"/><rect x="4" y="8" width="14" height="7" rx="1.5" stroke="#6b7280" stroke-width="1.6"/></svg>
+                Efectivo
+              </div>
+            </div>
+            <div class="pv-btn">Confirmar pedido</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="cta-final" id="descarga">
+    <div class="cta-bg">
+      <div class="cta-blob cb1"></div>
+      <div class="cta-blob cb2"></div>
+    </div>
+    <div class="container cta-inner">
+      <div class="cta-badge">
+        
+       
+      </div>
+      <h2 class="cta-title">¿Listo para dejar<br/>de hacer colas?</h2>
+      <p class="cta-sub">Únete a más de 5,000 usuarios que ya optimizan su almuerzo con FoodPass.</p>
+      <div class="store-btns">
+      
+        <a href="#" class="store-btn">
+          <svg width="24" height="24" fill="none" viewBox="0 0 24 24"><path d="M3.18 23.76c.3.17.65.19.98.07l11.65-6.73-2.5-2.5-10.13 9.16zM20.67 10.56L17.6 8.8l-2.77 2.77 2.77 2.77 3.1-1.79c.88-.51.88-1.49-.03-2zM3.18.24L13.31 9.4l-2.5 2.5L1.16.17C.84.05.49.07.18.24c-.18.1-.18.34 0 .46v-.46z" fill="white"/></svg>
+          <div>
+            <div class="store-label">GET IT ON</div>
+            <div class="store-name">Google Play</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="nav-logo footer-logo">
+          <div class="logo-mark">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+              <path d="M3 5h12M3 9h8M3 13h5" stroke="white" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <span>FoodPass</span>
+        </div>
+        <p>La solución definitiva para optimizar el flujo de pedidos en el sector gastronómico.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h5>Legal</h5>
+          <a href="#">Terms of Service</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+        <div class="footer-col">
+          <h5>Soporte</h5>
+          <a href="#">Contact Support</a>
+          <a href="#">Ayuda</a>
+        </div>
+        <div class="footer-col">
+          <h5>Social</h5>
+          <a href="#">Instagram</a>
+          <a href="#">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">© 2026 FoodPassTech.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
